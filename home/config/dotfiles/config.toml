@@ -1,0 +1,7 @@
+[[global]]
+hidden_files = [
+  "bashrc",
+  "profile",
+  "local",
+  "config"
+]

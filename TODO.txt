@@ -1,1 +1,2 @@
+- First, make correct neovim downloader and installer
 - Correct paths and rename uatest helper

@@ -1,0 +1,26 @@
+#!/bin/env python3
+import tomllib
+
+
+# From project to installation with backup option
+def install():
+    pass  # TODO: generate keep.toml based on config.toml and proj dir tree
+
+
+# Update current home dotfiles from currently bound project
+def get():
+    pass  # TODO: dont use parameters, just config files
+
+
+# Push my home's dotfiles to currently bound project
+def put():
+    pass  # TODO: this commits and pushes
+
+
+# Create a new dotfiles branch and push the to currently bound project
+def branch():
+    pass  # TODO: this commits and pushes
+
+
+if __name__ == "__main__":
+    pass
